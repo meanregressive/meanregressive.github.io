@@ -13,3 +13,5 @@ vendor/
 *.fls
 *.fdb_latexmk
 tmpclaude-*
+.DS_Store
+.claude/
