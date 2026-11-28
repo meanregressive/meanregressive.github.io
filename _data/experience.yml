@@ -8,11 +8,11 @@
   projects:
     - name: "Mozambique school meals program"
       bullets:
-        - "Led baseline enumerator training in Quelimane, Zambezia province, for a randomized controlled trial (RCT) evaluation of the sustainability of a national school meals program"
-        - "Developed questionnaires, programmed computer-assisted personal interviewing (CAPI) surveys, and supervised data collection, cleaning, and analysis for baseline and midline reports"
+        - "Led baseline enumerator training in Quelimane, Zambezia province, for a randomized controlled trial (RCT) evaluating strategies to promote the sustainability of a national school meals program"
+        - "Helped develop questionnaires, programmed computer-assisted personal interviewing (CAPI) surveys, and supervised data collection, cleaning, and analysis for baseline and midline evaluation reports"
     - name: "Literature review on women's empowerment interventions"
       bullets:
-        - "Led a literature review and evidence synthesis on the cost-effectiveness of agricultural interventions targeting women's economic empowerment, spanning 41 countries and 15 types of programs"
+        - "Led a literature review and evidence synthesis, including conducting systematic extractions and meta-analyses, on the cost-effectiveness of agricultural interventions targeting women's economic empowerment, spanning 41 countries and 15 types of programs"
     - name: "Takaful cash transfer secondary analysis"
       bullets:
         - "Cleaned and analyzed raw administrative data covering 13 million households in Egypt to estimate heterogeneous impacts of national cash transfers on ultra-poor households to inform future program design"
@@ -24,13 +24,13 @@
     - name: "Somalia ultra-poor graduation program"
       bullets:
         - "Conducted enumerator training (remotely) for midline and endline rounds of an RCT evaluation of an ultra-poor graduation model in Baidoa, Somalia"
-        - "Created and maintained dashboard to monitor data quality"
+        - "Worked on analyzing data and writing up midline and endline reports from the evaluation"
         - "Presented results to donors, implementation partners, and other key stakeholders at learning events in Lusaka, Zambia, and Nairobi, Kenya"
     - name: "Led adoption of agentic AI for research at IFPRI"
       bullets:
-        - "Developed and shared an [agent skill](https://github.com/meanregressive/capi-form-lifecycle) to build and manage CAPI surveys end-to-end"
+        - "Developed and shared an [agent skill](https://github.com/meanregressive/capi-form-lifecycle) to program CAPI surveys end-to-end"
         - "Led an IFPRI-wide training on getting started with agentic AI for research, attended by 100+ employees"
-        - "Part of IFPRI's Data Governance Management Committee to help draft organizational policy on AI use"
+        - "Joined IFPRI's Data Governance Management Committee to help draft organizational policy on AI use for research"
         - "Designed and led a hands-on training session for a team of 15 research analysts based out of Bangladesh on using Claude Code and agentic AI in their work"
 
 - org: "Equimundo (formerly Promundo-US)"
