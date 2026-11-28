@@ -4,7 +4,7 @@ education:
   - school: "American University"
     location: "Washington, DC, USA"
     year: "2025"
-    detail: "Real Analysis (Graduate); Linear Algebra, Multivariable Calculus (College)"
+    detail: "Real Analysis (Graduate); Linear Algebra, Multivariable Calculus (Undergraduate)"
   - school: "School of Advanced International Studies, Johns Hopkins University"
     location: "Bologna, Italy & Washington, DC, USA"
     year: "2019"
@@ -34,7 +34,7 @@ conferences:
     place: "Washington, DC"
     title: "Long-term impacts of transfers on IPV: Evidence from a 9-year post-program follow-up in Bangladesh"
   - year: 2022
-    event: "Sexual Violence Research Initiative (SVRI) Conference"
+    event: "Sexual Violence Research Initiative (SVRI) Forum"
     place: "Cancún"
     title: "The impact of the COVID-19 pandemic on couple relationships in Rwanda"
     url: "https://www.svriforum2022.org/conference-programme/"
