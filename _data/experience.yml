@@ -6,9 +6,13 @@
   dates: "2023–Present"
   roles: "Senior Research Analyst I (2026–Present); Research Analyst II (2023–2026)"
   projects:
+    - name: "India agricultural insurance and intimate partner violence"
+      bullets:
+        - "Helped design the questionnaire and led analysis for a randomized controlled trial (RCT) evaluating the impact of an agricultural insurance product on intimate partner violence (IPV) in Maharashtra and West Bengal, India"
+        - "Co-authored a forthcoming working paper with main results from this evaluation"
     - name: "Mozambique school meals program"
       bullets:
-        - "Led baseline enumerator training in Quelimane, Zambezia province, for a randomized controlled trial (RCT) evaluating strategies to promote the sustainability of a national school meals program"
+        - "Led baseline enumerator training in Quelimane, Zambezia province, for an RCT evaluating strategies to promote the sustainability of a national school meals program"
         - "Helped develop questionnaires, programmed computer-assisted personal interviewing (CAPI) surveys, and supervised data collection, cleaning, and analysis for baseline and midline evaluation reports"
     - name: "Literature review on women's empowerment interventions"
       bullets:
@@ -19,7 +23,7 @@
         - "Lead-authored a report finding that female-headed households and households with members with disabilities were among the largest beneficiaries of the cash transfers"
     - name: "Evaluation of social protection programs in Bangladesh"
       bullets:
-        - "Led analysis for two RCTs, of a national cash transfer program and of a nutrition-sensitive agricultural intervention in Bangladesh, both focused on women's empowerment"
+        - "Conducted all data analysis for two RCTs, of a national cash transfer program and of a nutrition-sensitive agricultural intervention in Bangladesh, focused on evaluating impacts on women's economic empowerment and IPV"
         - "Presented results at conferences and donor workshops and co-authored papers on both"
     - name: "Somalia ultra-poor graduation program"
       bullets:
