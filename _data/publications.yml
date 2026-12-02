@@ -4,6 +4,14 @@
 # Use "D. Rakshit" exactly so the template can highlight it.
 
 - type: journal
+  abbr: Soc. Sci. Med.
+  year: 2026
+  authors: ["R. Levtov", "K. Doyle", "D. Rakshit", "E. Karamage", "S. Ngayaboshya", "G. Munyemana", "D. Iradukunda", "S. Kazimbaya", "G. Barker", "F. Rutayisire"]
+  title: "Exploring the longer-term impacts of the gender-transformative Bandebereho program on violence against children, positive parenting practices, and child development: A six-year follow-up to a randomized controlled trial"
+  venue: "Social Science & Medicine, 120130"
+  url: "https://doi.org/10.1016/j.socscimed.2026.120130"
+
+- type: journal
   abbr: Appl. Econ. Lett.
   year: 2026
   authors: ["J. Allen IV", "N. Karachiwalla", "D. Rakshit"]
