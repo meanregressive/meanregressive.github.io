@@ -27,18 +27,7 @@ kramdown:
   syntax_highlighter: rouge
   hard_wrap: false
 
-paginate: 8
-paginate_path: "/blog/page:num/"
-
-permalink: /blog/:year/:slug/
-
 defaults:
-  - scope:
-      path: ""
-      type: "posts"
-    values:
-      layout: "post"
-      author: "Deboleena Rakshit"
   - scope:
       path: ""
       type: "pages"
@@ -58,10 +47,8 @@ exclude:
   - "C:/Users/**"
 
 plugins:
-  - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
-  - jekyll-paginate
 
 sass:
   style: compressed

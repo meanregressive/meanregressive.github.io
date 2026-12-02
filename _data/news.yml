@@ -2,7 +2,7 @@
 # `date` is free text — use "September 2026" or "2026" as precision allows.
 
 - date: "December 2026"
-  text: "New paper out in *Social Science & Medicine*: a [six-year follow-up of the Bandebereho trial in Rwanda](https://doi.org/10.1016/j.socscimed.2026.120130), looking at longer-term impacts on violence against children, positive parenting, and child development."
+  text: "New paper out in *Social Science & Medicine* looking at child development impacts from the [six-year follow-up of the Bandebereho trial in Rwanda](https://doi.org/10.1016/j.socscimed.2026.120130). Check it out!"
 - date: "September 2026"
   text: "Check out this new [agent skill](https://github.com/meanregressive/capi-form-lifecycle) I developed for end-to-end CAPI form programming. Feedback very welcome!"
 - date: "June 2026"
